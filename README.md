@@ -2,6 +2,8 @@
 
 A full-stack Flight Management System built with React, Node.js, Express, and MongoDB.
 
+![Dashboard](images/dashboard.svg)
+
 ## Features
 
 - **Create Booking**: Add new passenger bookings with validation
@@ -12,10 +14,32 @@ A full-stack Flight Management System built with React, Node.js, Express, and Mo
 
 ## Tech Stack
 
+![Tech Stack](images/tech-stack.svg)
+
 - **Frontend**: React, CSS3
 - **Backend**: Node.js, Express.js
 - **Database**: MongoDB
 - **HTTP Client**: Axios
+
+## Application Screenshots
+
+### Create Booking Form
+
+![Create Booking](images/create-booking.svg)
+
+Add new passenger bookings with comprehensive validation for all fields.
+
+### All Bookings Table
+
+![Bookings Table](images/bookings-table.svg)
+
+View, edit, and delete all passenger bookings in a clean tabular format.
+
+### Search Feature
+
+![Search Feature](images/search-feature.svg)
+
+Quickly find passengers by their unique phone number.
 
 ## Prerequisites
 
@@ -81,6 +105,7 @@ flight-management-system/
 │   │   └── index.js
 │   └── package.json
 │
+├── images/                    # Application screenshots
 └── README.md
 ```
 
